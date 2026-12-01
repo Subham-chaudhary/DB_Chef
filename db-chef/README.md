@@ -1,15 +1,15 @@
-# DB Chef 🧑‍🍳
+# DB Chef 
 
-A polished, production-quality database assistant tool built with React, Vite, and TailwindCSS.
+A  production-quality database assistant tool built with React, Vite, and TailwindCSS.
 
 ## Features
 
-- 🔌 **Universal Connections** - Connect to PostgreSQL, MySQL, MongoDB, SQLite, Oracle, Redis, Kafka, and more
-- 🤖 **AI Chat Assistant** - Convert SQL dialects, generate migrations, explain queries
-- ⚡ **Lightning Fast** - Built with Vite for instant hot module replacement
-- 🎨 **Beautiful UI** - Modern dark theme with smooth animations
-- 🔒 **Secure** - SSL support and encrypted credentials
-- 📊 **Schema Explorer** - Browse tables and columns with tree view
+-  **Universal Connections** - Connect to PostgreSQL, MySQL, MongoDB, SQLite, Oracle, Redis, Kafka, and more
+-  **AI Chat Assistant** - Convert SQL dialects, generate migrations, explain queries
+-  **Lightning Fast** - Built with Vite for instant hot module replacement
+-  **Beautiful UI** - Modern dark theme with smooth animations
+-  **Secure** - SSL support and encrypted credentials
+-  **Schema Explorer** - Browse tables and columns with tree view
 
 ## Quick Start
 
